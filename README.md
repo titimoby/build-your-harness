@@ -8,7 +8,7 @@ Each step is a single runnable file, and each new step comes with an article. Th
 is exactly what that article explains:
 
 ```bash
-diff 07-file-tools/Agent.java 08-truncation/Agent.java
+diff 08-truncation/Agent.java 09-compaction/Agent.java
 ```
 
 ## The steps
@@ -23,6 +23,7 @@ diff 07-file-tools/Agent.java 08-truncation/Agent.java
 | [06 — Guardrails](06-guardrails/) | Read-only allowlist, human approval, and a limit on tool rounds |
 | [07 — File tools](07-file-tools/) | Dedicated write and edit tools, so each tool gets its own permission |
 | [08 — Truncating tool output](08-truncation/) | Long tool results are cut, keeping the start and the end |
+| [09 — Compacting the history](09-compaction/) | Past a threshold, the model summarizes the conversation and the summary replaces the history |
 
 More steps will be added here, one per article.
 
@@ -39,7 +40,7 @@ More steps will be added here, one per article.
 | `LLM_API_KEY` | — | step 01 |
 | `LLM_MODEL` | `gpt-6-luna` | step 01 |
 | `LLM_PRICE_INPUT` / `LLM_PRICE_OUTPUT` | `0.10` / `0.50` ($ per million tokens) | step 02 |
-| `LLM_CONTEXT_WINDOW` | `1050000` tokens | step 02 |
+| `LLM_CONTEXT_WINDOW` | `1050000` tokens | step 02 (and the compaction threshold from step 09) |
 
 Prices and window size depend on your model: the API never reports them, so set them to get a meaningful counter.
 

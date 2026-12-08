@@ -43,3 +43,4 @@ Things to watch: the context percentage in the status bar after reading a big fi
   slices, and every slice stays in the history.
 - This caps one result, not the conversation: many reasonable outputs still fill the context window, request after request.
 
+**Next:** [Step 09 — Compacting the history](../09-compaction/)
